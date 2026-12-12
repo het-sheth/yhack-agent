@@ -1,8 +1,20 @@
-# [Name TBD] — Enterprise AI Agent via WhatsApp
+# Yapper
 
-> An AI agent that silently reads all your business email and Slack, but only interrupts you in WhatsApp when something actually needs your attention. You approve or edit with a tap or a voice note. Every action is Ed25519 signed for compliance.
+Yapper helps insurance brokers triage email and Slack from WhatsApp. It flags urgent requests and drafts replies for you to review.
 
 **Built at YHack 2026** | Harper "Personal AI Agents in Enterprises" Track
+
+## Approving a Slack reply in WhatsApp
+
+A contractor asks in Slack whether their certificate of insurance will be ready before work starts tomorrow. You ask Yapper for a draft in WhatsApp.
+
+> “I’ll send the certificate by 4 p.m. today. Does that give you enough time?”
+>
+> **Send Reply** · **Edit Draft** · **Skip**
+
+Tap **Send Reply** to post the draft in Slack.
+
+Het Sheth [fixed draft selection in the web app](https://github.com/het-sheth/yhack-agent/commit/88f4a767d6741493457c9aee7ad7178c4cb006a3). The app could mistake an older chat message for the draft. It now looks for the quoted reply in the send confirmation first.
 
 ---
 
